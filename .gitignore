@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+.streamlit/secrets.toml
+models/*.joblib
+models/*.pkl
+data/raw/*.csv
+data/processed/*
+!data/raw/README.md
+!data/processed/.gitkeep
+reports/*.csv
+reports/*.xlsx
